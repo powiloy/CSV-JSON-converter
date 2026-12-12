@@ -1,0 +1,5 @@
+id,product,price,in_stock,color
+1,Laptop,1500,True,
+2,Mouse,25,True,
+3,Monitor,320,False,
+4,Keyboard,60,True,black

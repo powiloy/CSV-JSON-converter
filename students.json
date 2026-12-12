@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Ali",
+        "age": "20",
+        "city": "Baku",
+        "faculty": "Computer Science"
+    },
+    {
+        "name": "Leyla",
+        "age": "22",
+        "city": "Ganja",
+        "faculty": "Economics"
+    },
+    {
+        "name": "Тимур",
+        "age": "21",
+        "city": "Sumgait",
+        "faculty": "Mathematics, Statistics"
+    },
+    {
+        "name": "Aysel",
+        "age": "19",
+        "city": "Baku",
+        "faculty": "Public Administration"
+    }
+]
